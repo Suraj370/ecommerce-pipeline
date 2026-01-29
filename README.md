@@ -155,3 +155,9 @@ node app.js
 3. **Load** - Saves raw and cleaned JSON to the shared `data/` directory
 4. **Present** - PHP reads the cleaned feed and renders an interactive catalog
 5. **Track** - Node.js captures user engagement events in real time
+
+https://github.com/user-attachments/assets/7a64b8b5-f5d0-430c-969a-8ab3f87c8015
+
+
+
+
