@@ -1,0 +1,24 @@
+{
+  "name": "tracker-node",
+  "version": "1.0.0",
+  "description": "Real-time engagement tracking for commerce media feeds",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "real-time",
+    "analytics",
+    "express",
+    "-pipeline"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1"
+  }
+}
